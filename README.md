@@ -8,30 +8,34 @@
 
 ## 项目状态
 
-- **当前阶段**：需求分析与设计阶段
-- **PRD文档**：`/Users/wangziyi/Desktop/obsidian/sys/prd.md`
-- **技术方案**：Cocos Creator + TypeScript，打包H5
+- **当前阶段**：Phaser MVP 开发中
+- **当前需求**：[PRD v3.1](./docs/product/PRD.md)
+- **历史方案**：[归档 PRD](./docs/archive/)
 
 ## 项目链接
 
-- [PRD文档](./prd.md)
+- [当前 PRD](./docs/product/PRD.md)
 - [GitHub仓库](https://github.com/ZiyiSpace/starry-night-explorer)
 
-## 协作说明
+## 本地开发
 
-本项目正在规划阶段，欢迎一起讨论和贡献！
+```bash
+npm install
+npm run dev
+npm run build
+```
 
 ## 项目目标
 
-- 完成3个完整章节（17个关卡）
+- 完成 3 个完整章节（7 个核心关卡）
 - 实现核心物理引擎
 - 完成UI系统和美术资源
 - 打包发布H5版本
 
 ## 技术栈
 
-- **游戏引擎**：Cocos Creator 3.x
-- **编程语言**：TypeScript
+- **游戏引擎**：Phaser + TypeScript
+- **构建工具**：Vite
 - **视觉风格**：艺术像素风（基于梵高《星月夜》）
 - **发布平台**：H5网页（二维码传播）
 
