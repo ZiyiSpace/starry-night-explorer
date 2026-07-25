@@ -1,0 +1,8 @@
+Use case: stylized-concept
+Asset type: Phaser game world-map FX mask overlay on chroma key
+Input image: use the provided UI screenshot only as the visual style, palette, and pixel-density reference.
+Primary request: Create a very sparse full-screen overlay of elegant pixel-art star glints for a premium space exploration map: around 18 tiny four-point or cross-shaped glints, mostly 2-8 logical pixels in radius at final 640x360 scale, scattered asymmetrically with large empty gaps. Use a restrained mix of warm antique gold, pale cyan, cool violet, and ivory. Include only two medium accent glints; all others tiny.
+Composition/framing: landscape 16:9, designed to be center-cropped and downscaled to 640x360. Every glint separated and fully inside a broad safe margin. Keep the center relatively quiet for interactive nodes.
+Style/medium: refined modern hard-edged pixel art, deliberate block clusters, crisp silhouettes, no smooth lens flares, no photographic bloom.
+Chroma background: perfectly flat solid #FF00FF magenta across every unused pixel, one uniform color, no gradient, texture, shadows, haze, or lighting variation. Do not use #FF00FF or hot-magenta in the glints.
+Constraints: FX MASK SOURCE ONLY. No starfield background, no dust field, no nebula, planets, Earth, moon, asteroids, spacecraft, characters, level nodes, floating islands, paths, dotted lines, rating stars, locks, UI, labels, numbers, text, logo, or watermark. No glint may touch the canvas edge.

@@ -1,0 +1,7 @@
+Use case: stylized-concept
+Asset type: Phaser game world-map parallax FAR layer, production asset
+Input image: use the provided local UI screenshot only as the exact visual style and palette reference, not as a composition template.
+Primary request: Create a clean 16:9 deep-space starfield background plate for a premium educational pixel-art space exploration game. Match the reference's deep navy-black space, rich indigo and violet accents, restrained cyan glints, rare warm gold highlights, handcrafted high-end pixel clusters, crisp deliberate silhouettes, and magical but scientifically grounded atmosphere.
+Composition/framing: landscape 16:9, designed to be center-cropped and downscaled to 640x360. Deep space only. A very subtle broad dark blue depth gradient and sparse tiny distant stars across the frame, with generous quiet negative space for later game nodes. Slightly denser star dust toward the edges, clean calm center.
+Style/medium: refined modern pixel art at a coherent low-resolution pixel grid, no painterly blur, no fake 3D render, no smooth vector gradients, no heavy dithering.
+Constraints: FAR OPAQUE BACKGROUND ONLY. No planets, no Earth, no moon, no asteroids, no spacecraft, no astronaut, no floating islands, no level nodes, no path, no dotted lines, no stars-as-rating icons, no locks, no UI panels, no buttons, no labels, no numbers, no text, no logo, no watermark. Avoid bright focal objects. Fill the entire canvas; opaque rectangular image.

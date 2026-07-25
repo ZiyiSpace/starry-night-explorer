@@ -1,0 +1,535 @@
+{
+  "level": "L07",
+  "pass": true,
+  "assets": {
+    "far": {
+      "size": [
+        640,
+        360
+      ],
+      "alphaBBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "transparentPixelCount": 0,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "mid": {
+      "size": [
+        640,
+        360
+      ],
+      "alphaBBox": [
+        17,
+        8,
+        621,
+        346
+      ],
+      "transparentPixelCount": 219964,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "near": {
+      "size": [
+        640,
+        360
+      ],
+      "alphaBBox": [
+        0,
+        228,
+        640,
+        360
+      ],
+      "transparentPixelCount": 206922,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "fx-mask": {
+      "size": [
+        640,
+        360
+      ],
+      "alphaBBox": [
+        12,
+        1,
+        638,
+        360
+      ],
+      "transparentPixelCount": 228108,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "sun-body": {
+      "frameSize": [
+        240,
+        240
+      ],
+      "frameCount": 8,
+      "alphaBboxes": [
+        [
+          48,
+          48,
+          192,
+          192
+        ],
+        [
+          48,
+          48,
+          192,
+          192
+        ],
+        [
+          48,
+          48,
+          192,
+          192
+        ],
+        [
+          48,
+          48,
+          192,
+          192
+        ],
+        [
+          48,
+          48,
+          192,
+          192
+        ],
+        [
+          48,
+          48,
+          192,
+          192
+        ],
+        [
+          48,
+          48,
+          192,
+          192
+        ],
+        [
+          48,
+          48,
+          192,
+          192
+        ]
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "sun-corona": {
+      "frameSize": [
+        240,
+        240
+      ],
+      "frameCount": 8,
+      "alphaBboxes": [
+        [
+          42,
+          44,
+          197,
+          195
+        ],
+        [
+          39,
+          40,
+          201,
+          199
+        ],
+        [
+          34,
+          34,
+          206,
+          206
+        ],
+        [
+          37,
+          39,
+          203,
+          201
+        ],
+        [
+          40,
+          38,
+          199,
+          202
+        ],
+        [
+          40,
+          41,
+          201,
+          200
+        ],
+        [
+          40,
+          38,
+          200,
+          202
+        ],
+        [
+          39,
+          43,
+          201,
+          197
+        ]
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "sun-flare": {
+      "frameSize": [
+        240,
+        240
+      ],
+      "frameCount": 8,
+      "alphaBboxes": [
+        [
+          55,
+          60,
+          185,
+          180
+        ],
+        [
+          48,
+          57,
+          192,
+          182
+        ],
+        [
+          40,
+          49,
+          200,
+          192
+        ],
+        [
+          38,
+          45,
+          202,
+          195
+        ],
+        [
+          37,
+          43,
+          202,
+          197
+        ],
+        [
+          38,
+          40,
+          202,
+          199
+        ],
+        [
+          37,
+          38,
+          202,
+          201
+        ],
+        [
+          48,
+          49,
+          193,
+          192
+        ]
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "planet-generator": {
+      "frameSize": [
+        128,
+        128
+      ],
+      "frameCount": 6,
+      "alphaBboxes": [
+        [
+          10,
+          22,
+          118,
+          106
+        ],
+        [
+          10,
+          10,
+          119,
+          118
+        ],
+        [
+          10,
+          19,
+          118,
+          109
+        ],
+        [
+          10,
+          19,
+          118,
+          109
+        ],
+        [
+          10,
+          10,
+          119,
+          119
+        ],
+        [
+          10,
+          23,
+          118,
+          105
+        ]
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "planets": {
+      "frameSize": [
+        96,
+        96
+      ],
+      "frameCount": 24,
+      "alphaBboxes": [
+        [
+          18,
+          18,
+          77,
+          78
+        ],
+        [
+          18,
+          18,
+          77,
+          78
+        ],
+        [
+          18,
+          18,
+          77,
+          78
+        ],
+        [
+          18,
+          18,
+          77,
+          78
+        ],
+        [
+          18,
+          18,
+          77,
+          78
+        ],
+        [
+          18,
+          18,
+          77,
+          78
+        ],
+        [
+          18,
+          18,
+          77,
+          78
+        ],
+        [
+          18,
+          18,
+          77,
+          78
+        ],
+        [
+          22,
+          22,
+          75,
+          75
+        ],
+        [
+          22,
+          22,
+          75,
+          75
+        ],
+        [
+          22,
+          22,
+          75,
+          75
+        ],
+        [
+          22,
+          22,
+          75,
+          75
+        ],
+        [
+          22,
+          22,
+          75,
+          75
+        ],
+        [
+          22,
+          22,
+          75,
+          75
+        ],
+        [
+          22,
+          22,
+          75,
+          75
+        ],
+        [
+          22,
+          22,
+          75,
+          75
+        ],
+        [
+          16,
+          16,
+          80,
+          80
+        ],
+        [
+          16,
+          16,
+          80,
+          80
+        ],
+        [
+          16,
+          16,
+          79,
+          80
+        ],
+        [
+          16,
+          16,
+          79,
+          80
+        ],
+        [
+          16,
+          16,
+          80,
+          80
+        ],
+        [
+          16,
+          16,
+          79,
+          80
+        ],
+        [
+          16,
+          16,
+          79,
+          80
+        ],
+        [
+          16,
+          16,
+          79,
+          80
+        ]
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "orbit-environments": {
+      "sheetSize": [
+        256,
+        128
+      ],
+      "expectedSize": [
+        256,
+        128
+      ],
+      "alphaBBox": [
+        5,
+        45,
+        251,
+        83
+      ],
+      "empty": false,
+      "outputEdgeTouch": false,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "century-acceleration-season-mask": {
+      "sheetSize": [
+        240,
+        96
+      ],
+      "expectedSize": [
+        240,
+        96
+      ],
+      "alphaBBox": [
+        4,
+        19,
+        236,
+        76
+      ],
+      "empty": false,
+      "outputEdgeTouch": false,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "century-acceleration-year-counter-base": {
+      "sheetSize": [
+        240,
+        96
+      ],
+      "expectedSize": [
+        240,
+        96
+      ],
+      "alphaBBox": [
+        4,
+        15,
+        236,
+        80
+      ],
+      "empty": false,
+      "outputEdgeTouch": false,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "century-acceleration-stable-orbit-glow": {
+      "sheetSize": [
+        240,
+        96
+      ],
+      "expectedSize": [
+        240,
+        96
+      ],
+      "alphaBBox": [
+        4,
+        19,
+        236,
+        77
+      ],
+      "empty": false,
+      "outputEdgeTouch": false,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    }
+  }
+}

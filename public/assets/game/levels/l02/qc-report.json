@@ -1,0 +1,766 @@
+{
+  "scope": "L02",
+  "stagingOnly": true,
+  "backgrounds": {
+    "far": {
+      "path": "background/background-far.png",
+      "size": [
+        640,
+        360
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "mid": {
+      "path": "background/background-mid.png",
+      "size": [
+        640,
+        360
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "near": {
+      "path": "background/background-near.png",
+      "size": [
+        640,
+        360
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "fx-mask": {
+      "path": "background/background-fx-mask.png",
+      "size": [
+        640,
+        360
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    }
+  },
+  "assets": {
+    "facility-tiles": {
+      "frameCount": 12,
+      "frameSize": [
+        32,
+        32
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          3,
+          3,
+          29,
+          28
+        ],
+        [
+          2,
+          3,
+          29,
+          28
+        ],
+        [
+          2,
+          3,
+          29,
+          28
+        ],
+        [
+          3,
+          3,
+          28,
+          28
+        ],
+        [
+          3,
+          8,
+          29,
+          23
+        ],
+        [
+          2,
+          6,
+          29,
+          25
+        ],
+        [
+          2,
+          6,
+          29,
+          25
+        ],
+        [
+          3,
+          4,
+          28,
+          27
+        ],
+        [
+          3,
+          9,
+          29,
+          23
+        ],
+        [
+          4,
+          10,
+          27,
+          22
+        ],
+        [
+          5,
+          3,
+          26,
+          28
+        ],
+        [
+          5,
+          6,
+          26,
+          26
+        ]
+      ],
+      "pass": true
+    },
+    "gravity-console": {
+      "frameCount": 10,
+      "frameSize": [
+        96,
+        96
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ],
+        [
+          9,
+          8,
+          87,
+          88
+        ]
+      ],
+      "pass": true
+    },
+    "fuse-pickup": {
+      "frameCount": 8,
+      "frameSize": [
+        32,
+        32
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          10,
+          3,
+          22,
+          28
+        ],
+        [
+          10,
+          3,
+          22,
+          28
+        ],
+        [
+          10,
+          3,
+          22,
+          28
+        ],
+        [
+          10,
+          3,
+          22,
+          28
+        ],
+        [
+          10,
+          3,
+          22,
+          28
+        ],
+        [
+          10,
+          3,
+          22,
+          28
+        ],
+        [
+          10,
+          3,
+          22,
+          28
+        ],
+        [
+          10,
+          3,
+          22,
+          28
+        ]
+      ],
+      "pass": true
+    },
+    "counterweight": {
+      "frameCount": 1,
+      "frameSize": [
+        72,
+        72
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          4,
+          9,
+          67,
+          68
+        ]
+      ],
+      "pass": true
+    },
+    "pressure-plate": {
+      "frameCount": 5,
+      "frameSize": [
+        96,
+        32
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          15,
+          2,
+          82,
+          28
+        ],
+        [
+          10,
+          4,
+          87,
+          28
+        ],
+        [
+          10,
+          8,
+          87,
+          28
+        ],
+        [
+          9,
+          6,
+          87,
+          28
+        ],
+        [
+          9,
+          7,
+          87,
+          28
+        ]
+      ],
+      "pass": true
+    },
+    "isolation-gate": {
+      "frameCount": 9,
+      "frameSize": [
+        96,
+        160
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          5,
+          8,
+          92,
+          152
+        ],
+        [
+          5,
+          8,
+          92,
+          152
+        ],
+        [
+          5,
+          8,
+          92,
+          152
+        ],
+        [
+          5,
+          8,
+          92,
+          152
+        ],
+        [
+          5,
+          8,
+          92,
+          152
+        ],
+        [
+          5,
+          8,
+          92,
+          152
+        ],
+        [
+          5,
+          8,
+          92,
+          152
+        ],
+        [
+          5,
+          8,
+          92,
+          152
+        ],
+        [
+          5,
+          8,
+          92,
+          152
+        ]
+      ],
+      "pass": true
+    },
+    "fuse-console": {
+      "frameCount": 7,
+      "frameSize": [
+        112,
+        112
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          24,
+          8,
+          88,
+          104
+        ],
+        [
+          24,
+          8,
+          88,
+          104
+        ],
+        [
+          24,
+          8,
+          88,
+          104
+        ],
+        [
+          24,
+          8,
+          88,
+          104
+        ],
+        [
+          24,
+          8,
+          88,
+          104
+        ],
+        [
+          24,
+          8,
+          88,
+          104
+        ],
+        [
+          24,
+          8,
+          88,
+          104
+        ]
+      ],
+      "pass": true
+    },
+    "exit-door": {
+      "frameCount": 9,
+      "frameSize": [
+        112,
+        160
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          4,
+          55,
+          108,
+          152
+        ],
+        [
+          4,
+          54,
+          108,
+          152
+        ],
+        [
+          4,
+          55,
+          108,
+          152
+        ],
+        [
+          4,
+          55,
+          108,
+          152
+        ],
+        [
+          4,
+          54,
+          108,
+          152
+        ],
+        [
+          4,
+          55,
+          108,
+          152
+        ],
+        [
+          4,
+          54,
+          108,
+          152
+        ],
+        [
+          4,
+          54,
+          108,
+          152
+        ],
+        [
+          4,
+          54,
+          108,
+          152
+        ]
+      ],
+      "pass": true
+    },
+    "facility-vfx": {
+      "frameCount": 18,
+      "frameSize": [
+        64,
+        64
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          30,
+          24,
+          34,
+          39
+        ],
+        [
+          28,
+          13,
+          35,
+          51
+        ],
+        [
+          21,
+          9,
+          43,
+          55
+        ],
+        [
+          22,
+          6,
+          42,
+          57
+        ],
+        [
+          23,
+          7,
+          41,
+          56
+        ],
+        [
+          29,
+          16,
+          35,
+          48
+        ],
+        [
+          14,
+          30,
+          50,
+          34
+        ],
+        [
+          16,
+          27,
+          47,
+          37
+        ],
+        [
+          8,
+          6,
+          56,
+          57
+        ],
+        [
+          10,
+          7,
+          54,
+          57
+        ],
+        [
+          12,
+          26,
+          51,
+          37
+        ],
+        [
+          16,
+          29,
+          47,
+          34
+        ],
+        [
+          31,
+          31,
+          33,
+          33
+        ],
+        [
+          11,
+          31,
+          53,
+          33
+        ],
+        [
+          11,
+          30,
+          52,
+          34
+        ],
+        [
+          9,
+          29,
+          55,
+          34
+        ],
+        [
+          6,
+          28,
+          57,
+          36
+        ],
+        [
+          8,
+          29,
+          55,
+          34
+        ]
+      ],
+      "pass": true
+    }
+  },
+  "processorQc": {
+    "facility-tiles": [
+      {
+        "path": "facility-tiles/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "gravity-console": [
+      {
+        "path": "gravity-console/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "fuse-pickup": [
+      {
+        "path": "fuse-pickup/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "counterweight": [
+      {
+        "path": "counterweight/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "pressure-plate": [
+      {
+        "path": "pressure-plate/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "isolation-gate": [
+      {
+        "path": "isolation-gate/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "fuse-console": [
+      {
+        "path": "fuse-console/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "exit-door": [
+      {
+        "path": "exit-door/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "facility-vfx": [
+      {
+        "path": "facility-vfx/low-gravity-jump-trail/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      },
+      {
+        "path": "facility-vfx/pressure-impact-dust/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      },
+      {
+        "path": "facility-vfx/power-line-pulse/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ]
+  },
+  "pass": true
+}

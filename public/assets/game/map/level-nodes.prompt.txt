@@ -1,0 +1,14 @@
+Use case: stylized-concept
+Asset type: production 2D game world-map level-node prop sheet
+Input images: approved pilot contact sheet; approved Moon High Jump node; original world-map UI; layout-only 2x3 guide.
+Primary request: Create exactly one 2-row by 3-column sheet containing six independent floating level nodes, one centered object per cell, in this exact row-major order:
+1. Moon gravity facility: compact dark lunar floating island, pale cratered top, one small cyan glass-dome laboratory and two tiny antenna instruments.
+2. Earth communication satellite: bright blue-green miniature Earth globe seated in a small floating orbital cradle, with one compact silver communication satellite and subtle cyan radio dish shapes.
+3. Purple orbital-height planet: saturated violet gas planet fragment on a dark floating base, thin cyan/violet orbital rings and two tiny scientific probe modules.
+4. Moon SOS rescue: rugged pale lunar floating island, a tiny stranded astronaut silhouette beside a coral SOS beacon and small crashed equipment; no letters or readable symbols.
+5. Volcanic/forest system design: compact floating world split naturally between orange volcanic rock and a lush green forest valley, with a small translucent cyan protective dome.
+6. Green water-rich custom planet: compact floating emerald-and-teal planet island with winding cyan water, small forest clusters and a delicate translucent cyan atmosphere dome.
+Style: refined modern pixel art matching the references; coherent low-resolution pixel grid, crisp clustered pixels, dark indigo outlines, purple-blue cosmic palette, restrained cyan rim light and sparse gold/coral accents.
+Layout: use the guide only for six equal invisible slots. Every full node is centered inside the central 62% of its cell. Do not reproduce guide boxes, marks, borders or background.
+Background: perfectly flat solid #FF00FF magenta; no gradients, texture, shadows, floor, glow or reflection. Do not use hot magenta inside the nodes.
+Constraints: no text, letters, numbers, badges, stars, lock, path, dotted line, UI, labels, logo or watermark. Nothing touches a cell edge.

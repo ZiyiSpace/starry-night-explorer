@@ -1,0 +1,48 @@
+{
+  "scope": "L03",
+  "status": "staging",
+  "runtimeDestinationUntouched": "public/assets/game/levels/l03",
+  "entries": [
+    {
+      "id": "l03.background",
+      "layers": [
+        "background/background-far.png",
+        "background/background-mid.png",
+        "background/background-near.png",
+        "background/background-fx-mask.png"
+      ],
+      "sizePerLayer": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "l03.earth",
+      "layers": [
+        "earth/earth-body.png",
+        "earth/earth-clouds.png",
+        "earth/earth-highlight.png",
+        "earth/earth-atmosphere-danger.png"
+      ],
+      "sizePerLayer": [
+        280,
+        280
+      ]
+    },
+    {
+      "id": "l03.communication-satellite",
+      "stagingPath": "communication-satellite/communication-satellite.png",
+      "atlas": "communication-satellite/atlas.json"
+    },
+    {
+      "id": "l03.launch-kit",
+      "stagingPath": "launch-kit/launch-kit.png",
+      "atlas": "launch-kit/atlas.json"
+    },
+    {
+      "id": "l03.outcome-vfx",
+      "stagingPath": "outcome-vfx/outcome-vfx.png",
+      "atlas": "outcome-vfx/atlas.json"
+    }
+  ]
+}

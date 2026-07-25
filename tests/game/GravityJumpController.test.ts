@@ -39,4 +39,20 @@ describe('GravityJumpController', () => {
 
     expect(result.velocityY).toBeLessThan(0);
   });
+
+  it('emits the target event only on the frame it is crossed', () => {
+    const jump = new GravityJumpController({
+      floorY: 600,
+      targetY: 600 - TARGET_HEIGHT,
+      gravity: CELESTIAL_BODIES.moon.gravity,
+    });
+    jump.requestJump(0);
+
+    let eventCount = 0;
+    for (let now = 16; now < 7_000; now += 16) {
+      if (jump.step(0.016, now).targetReachedThisFrame) eventCount += 1;
+    }
+
+    expect(eventCount).toBe(1);
+  });
 });

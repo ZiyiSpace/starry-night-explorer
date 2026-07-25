@@ -1,0 +1,8 @@
+Use case: stylized-concept
+Asset type: Phaser game world-map parallax MID layer on chroma key
+Input image: use the provided UI screenshot only as the visual style and palette reference.
+Primary request: Create a sparse atmospheric mid-depth overlay for a premium pixel-art space exploration map: two or three soft but pixel-clustered distant nebula wisps and one tiny far spiral galaxy, placed mainly near the left and right edges, leaving the center and most of the canvas empty. The visible artwork must use dark indigo, cobalt blue and cyan only, with a few muted lavender pixels that are clearly far from the key color.
+Composition/framing: landscape 16:9, designed to be center-cropped and downscaled to 640x360; all visible motifs fully inside the frame; broad generous gaps between them; no full-canvas space background.
+Style/medium: refined modern pixel art, coherent low-resolution pixel grid, crisp clusters, restrained soft atmosphere created through pixel steps rather than smooth painterly fog.
+Chroma background: perfectly flat solid #FF00FF magenta across every unused pixel, one uniform color, no gradient, no texture, no shadows, no glow or color spill on the background. Do not use #FF00FF or near-hot-magenta anywhere in the artwork.
+Constraints: MID TRANSPARENT OVERLAY SOURCE ONLY. No stars except a few embedded dust pixels, no planets, Earth, moon, sun, asteroids, spacecraft, characters, level nodes, floating islands, paths, dotted lines, rating stars, locks, UI, labels, numbers, text, logo, or watermark. Nothing may touch the canvas edges.

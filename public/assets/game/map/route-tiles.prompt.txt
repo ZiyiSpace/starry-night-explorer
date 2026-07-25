@@ -1,0 +1,8 @@
+Use case: stylized-concept
+Asset type: production pixel-art world-map route tile sheet
+Input images: approved pilot contact sheet; original world-map UI; layout-only 2x4 guide.
+Primary request: Create exactly one 2-row by 4-column sheet. The first seven cells contain one modular dotted cosmic route tile each in row-major order: horizontal; vertical; top-to-right corner; right-to-bottom corner; bottom-to-left corner; left-to-top corner; four-direction checkpoint with a compact golden four-point star centered in a cyan circular node. Cell eight is empty magenta.
+Route design: evenly spaced chunky cyan-blue pixel dashes, deep indigo shadow pixels, tiny pale-cyan highlights; identical route thickness, dash rhythm, endpoint alignment and scale. Corners are readable 90-degree pixel curves. Only intended route stubs touch their stated cardinal edges.
+Style: refined modern pixel art matching the references; crisp hard-edged clusters; sparse warm gold at checkpoint; no blur, vector curves, painterly texture or fake 3D.
+Background: perfectly flat solid #FF00FF magenta; no gradient, texture, glow, shadow or floor. Do not use hot magenta in route art.
+Constraints: no text, letters, numbers, arrows, labels, UI, locks, rating stars, planets, characters, logo or watermark. Do not reproduce guide marks or dividers.

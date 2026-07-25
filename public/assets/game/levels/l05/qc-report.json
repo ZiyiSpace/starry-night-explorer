@@ -1,0 +1,516 @@
+{
+  "level": "l05",
+  "passed": true,
+  "expectedPathPolicy": "staging mirror; no runtime expectedPath overwritten",
+  "files": [
+    {
+      "path": "l05/background-far.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGB",
+      "alphaPolicy": "opaque",
+      "opaquePass": true,
+      "hasTransparencyPass": null,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l05/background-earth.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l05/background-moon.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l05/background-near.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l05/background-fx-mask.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l05/rescue-ship.png",
+      "size": [
+        1536,
+        72
+      ],
+      "expectedSize": [
+        1536,
+        72
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l05/stranded-astronaut.png",
+      "size": [
+        896,
+        64
+      ],
+      "expectedSize": [
+        896,
+        64
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l05/rendezvous-kit.png",
+      "size": [
+        256,
+        112
+      ],
+      "expectedSize": [
+        256,
+        112
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    }
+  ],
+  "frameChecks": [
+    {
+      "asset": "ships",
+      "frame": 0,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 1,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 2,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 3,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 4,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 5,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 6,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 7,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 8,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 9,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 10,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 11,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 12,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 13,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 14,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "ships",
+      "frame": 15,
+      "size": [
+        96,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 0,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 1,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 2,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 3,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 4,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 5,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 6,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 7,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 8,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 9,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 10,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 11,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 12,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "astronauts",
+      "frame": 13,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "kit",
+      "frame": 0,
+      "size": [
+        85,
+        112
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "kit",
+      "frame": 1,
+      "size": [
+        85,
+        112
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "kit",
+      "frame": 2,
+      "size": [
+        86,
+        112
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    }
+  ]
+}

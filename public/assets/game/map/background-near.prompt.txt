@@ -1,0 +1,8 @@
+Use case: stylized-concept
+Asset type: Phaser game world-map parallax NEAR layer on chroma key
+Input image: use the provided UI screenshot only as the visual style, palette, lighting, and pixel-density reference.
+Primary request: Create a foreground-depth overlay for a premium pixel-art space exploration world map. A majestic partial Earth horizon arc rises only from the bottom edge, occupying roughly the bottom 22% of the final 16:9 frame: deep teal oceans, muted olive-gold land, thin cyan atmospheric rim and restrained warm sunrise highlights. Add only three or four small irregular rocky asteroids near the extreme left and right edges, clearly separated from Earth and from each other. Keep the central upper 70% empty for gameplay nodes.
+Composition/framing: landscape 16:9, designed to be center-cropped and downscaled to 640x360. Earth centered along the lower edge and intentionally continues below the canvas; side asteroids fully visible with generous isolation.
+Style/medium: refined modern pixel art matching the reference, coherent low-resolution pixel grid, crisp hand-placed clusters, high-quality shading, no painterly blur, no 3D render, no smooth vector gradients.
+Chroma background: perfectly flat solid #FF00FF magenta across every unused pixel, one uniform color, no gradient, texture, shadows, floor, or lighting variation. Do not use #FF00FF or hot-magenta anywhere in the artwork.
+Constraints: NEAR TRANSPARENT OVERLAY SOURCE ONLY. No stars, nebula, galaxy, moon, sun, spacecraft, astronauts, satellites, floating level islands, flags, level nodes, paths, dotted lines, rating stars, locks, UI, labels, numbers, text, logo, or watermark. Keep a crisp clean silhouette against the chroma key.

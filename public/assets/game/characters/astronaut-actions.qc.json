@@ -1,0 +1,327 @@
+{
+  "passed": true,
+  "atlas": {
+    "frameCount": 38,
+    "expectedFrameCount": 38,
+    "size": [
+      2432,
+      64
+    ],
+    "transparent": true,
+    "sha256": "e5d09f856bf5ab53c715806894a287aa1d71674b534318429bb0803b77bc622f",
+    "hotMagentaVisiblePixelCount": 0,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "actions": {
+    "idle": {
+      "frameCount": 4,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          17,
+          7,
+          46,
+          59
+        ],
+        [
+          17,
+          7,
+          46,
+          59
+        ],
+        [
+          17,
+          7,
+          46,
+          59
+        ],
+        [
+          17,
+          7,
+          47,
+          59
+        ]
+      ],
+      "passed": true
+    },
+    "walk": {
+      "frameCount": 8,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          16,
+          7,
+          47,
+          59
+        ],
+        [
+          17,
+          9,
+          47,
+          59
+        ],
+        [
+          17,
+          7,
+          47,
+          59
+        ],
+        [
+          16,
+          7,
+          47,
+          59
+        ],
+        [
+          17,
+          7,
+          47,
+          59
+        ],
+        [
+          17,
+          9,
+          47,
+          59
+        ],
+        [
+          17,
+          7,
+          47,
+          59
+        ],
+        [
+          16,
+          7,
+          47,
+          59
+        ]
+      ],
+      "passed": true
+    },
+    "crouch": {
+      "frameCount": 3,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          16,
+          7,
+          47,
+          59
+        ],
+        [
+          15,
+          15,
+          48,
+          59
+        ],
+        [
+          15,
+          18,
+          49,
+          59
+        ]
+      ],
+      "passed": true
+    },
+    "rise": {
+      "frameCount": 3,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          17,
+          23,
+          46,
+          59
+        ],
+        [
+          17,
+          14,
+          46,
+          59
+        ],
+        [
+          17,
+          7,
+          46,
+          59
+        ]
+      ],
+      "passed": true
+    },
+    "float": {
+      "frameCount": 4,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          16,
+          6,
+          47,
+          58
+        ],
+        [
+          17,
+          6,
+          47,
+          58
+        ],
+        [
+          15,
+          10,
+          49,
+          54
+        ],
+        [
+          17,
+          6,
+          47,
+          58
+        ]
+      ],
+      "passed": true
+    },
+    "fall": {
+      "frameCount": 3,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          15,
+          7,
+          49,
+          56
+        ],
+        [
+          15,
+          6,
+          49,
+          58
+        ],
+        [
+          13,
+          9,
+          50,
+          55
+        ]
+      ],
+      "passed": true
+    },
+    "land": {
+      "frameCount": 4,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          13,
+          7,
+          51,
+          59
+        ],
+        [
+          17,
+          17,
+          46,
+          59
+        ],
+        [
+          17,
+          10,
+          46,
+          59
+        ],
+        [
+          17,
+          8,
+          46,
+          59
+        ]
+      ],
+      "passed": true
+    },
+    "celebrate": {
+      "frameCount": 6,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          17,
+          7,
+          46,
+          59
+        ],
+        [
+          16,
+          7,
+          47,
+          59
+        ],
+        [
+          14,
+          7,
+          50,
+          59
+        ],
+        [
+          14,
+          8,
+          49,
+          59
+        ],
+        [
+          16,
+          7,
+          48,
+          59
+        ],
+        [
+          17,
+          7,
+          46,
+          59
+        ]
+      ],
+      "passed": true
+    },
+    "startled": {
+      "frameCount": 3,
+      "emptyFrames": [],
+      "edgeTouchFrames": [],
+      "frameAlphaBboxes": [
+        [
+          17,
+          7,
+          46,
+          59
+        ],
+        [
+          14,
+          9,
+          50,
+          59
+        ],
+        [
+          14,
+          8,
+          50,
+          59
+        ]
+      ],
+      "passed": true
+    }
+  },
+  "global": {
+    "emptyFrameCount": 0,
+    "edgeTouchFrameCount": 0,
+    "pasteClampedFrameCount": 0
+  }
+}

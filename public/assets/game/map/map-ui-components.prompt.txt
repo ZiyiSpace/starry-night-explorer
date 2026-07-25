@@ -1,0 +1,14 @@
+Use case: stylized-concept
+Asset type: production pixel-art world-map state and UI component sheet
+Input images: approved pilot contact sheet; original world-map UI; layout-only 2x3 guide.
+Primary request: Create exactly one 2-row by 3-column sheet in row-major order:
+1. closed dark-steel pixel padlock with gold-edged shackle and cyan highlight;
+2. same lock unlocking, shackle lifting halfway with one restrained attached golden spark cluster;
+3. same lock fully open with calm cyan/gold highlight;
+4. hollow circular emerald/cyan completion halo only, designed behind a 112x112 node;
+5. compact emerald-and-gold completion seal with a simple check-shaped tick, no words;
+6. blank warm parchment-gold speech-tab plaque with centered downward pointer, dark indigo edge and completely empty interior.
+Style: refined modern pixel art matching the references; crisp pixel clusters, deep navy shadows, cool cyan, antique gold and restrained emerald.
+Layout: one component per invisible cell, centered with generous margin. Locks share identity, scale, material and bottom anchor; only shackle state changes. Do not reproduce guide boxes, marks, dividers or background.
+Background: perfectly flat solid #FF00FF magenta; no gradient, texture, shadow, floor, glow or reflection. Do not use hot magenta inside components.
+Constraints: no titles, words, letters, numbers, rating stars, planets, characters, route, extra badges, logo or watermark. Nothing touches a cell edge.

@@ -1,0 +1,457 @@
+{
+  "scope": "L03",
+  "stagingOnly": true,
+  "backgrounds": {
+    "far": {
+      "path": "background/background-far.png",
+      "size": [
+        640,
+        360
+      ],
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "mid": {
+      "path": "background/background-mid.png",
+      "size": [
+        640,
+        360
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "near": {
+      "path": "background/background-near.png",
+      "size": [
+        640,
+        360
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "fx-mask": {
+      "path": "background/background-fx-mask.png",
+      "size": [
+        640,
+        360
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    }
+  },
+  "earthLayers": {
+    "body": {
+      "frameCount": 1,
+      "frameSize": [
+        280,
+        280
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          40,
+          34,
+          252,
+          243
+        ]
+      ],
+      "pass": true,
+      "path": "earth/earth-body.png"
+    },
+    "clouds": {
+      "frameCount": 1,
+      "frameSize": [
+        280,
+        280
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          30,
+          38,
+          238,
+          241
+        ]
+      ],
+      "pass": true,
+      "path": "earth/earth-clouds.png"
+    },
+    "highlight": {
+      "frameCount": 1,
+      "frameSize": [
+        280,
+        280
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          41,
+          30,
+          243,
+          238
+        ]
+      ],
+      "pass": true,
+      "path": "earth/earth-highlight.png"
+    },
+    "atmosphere-danger": {
+      "frameCount": 1,
+      "frameSize": [
+        280,
+        280
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          29,
+          30,
+          240,
+          241
+        ]
+      ],
+      "pass": true,
+      "path": "earth/earth-atmosphere-danger.png"
+    }
+  },
+  "assets": {
+    "communication-satellite": {
+      "frameCount": 12,
+      "frameSize": [
+        64,
+        64
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          6,
+          18,
+          57,
+          45
+        ],
+        [
+          6,
+          18,
+          57,
+          45
+        ],
+        [
+          6,
+          18,
+          57,
+          45
+        ],
+        [
+          6,
+          18,
+          57,
+          45
+        ],
+        [
+          6,
+          18,
+          57,
+          46
+        ],
+        [
+          6,
+          13,
+          57,
+          51
+        ],
+        [
+          6,
+          11,
+          57,
+          52
+        ],
+        [
+          6,
+          12,
+          57,
+          51
+        ],
+        [
+          5,
+          18,
+          58,
+          46
+        ],
+        [
+          5,
+          18,
+          58,
+          46
+        ],
+        [
+          5,
+          18,
+          58,
+          46
+        ],
+        [
+          6,
+          18,
+          57,
+          46
+        ]
+      ],
+      "pass": true
+    },
+    "launch-kit": {
+      "frameCount": 3,
+      "frameSize": [
+        64,
+        96
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          3,
+          29,
+          61,
+          67
+        ],
+        [
+          3,
+          27,
+          61,
+          68
+        ],
+        [
+          3,
+          19,
+          61,
+          77
+        ]
+      ],
+      "pass": true
+    },
+    "outcome-vfx": {
+      "frameCount": 22,
+      "frameSize": [
+        64,
+        64
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "alphaBboxes": [
+        [
+          27,
+          27,
+          36,
+          36
+        ],
+        [
+          26,
+          19,
+          38,
+          44
+        ],
+        [
+          25,
+          12,
+          38,
+          52
+        ],
+        [
+          25,
+          9,
+          38,
+          55
+        ],
+        [
+          23,
+          6,
+          40,
+          57
+        ],
+        [
+          24,
+          8,
+          40,
+          55
+        ],
+        [
+          24,
+          9,
+          39,
+          55
+        ],
+        [
+          23,
+          9,
+          40,
+          55
+        ],
+        [
+          30,
+          30,
+          33,
+          33
+        ],
+        [
+          16,
+          23,
+          47,
+          41
+        ],
+        [
+          12,
+          18,
+          52,
+          46
+        ],
+        [
+          7,
+          11,
+          56,
+          53
+        ],
+        [
+          6,
+          9,
+          57,
+          54
+        ],
+        [
+          9,
+          13,
+          54,
+          51
+        ],
+        [
+          14,
+          18,
+          50,
+          45
+        ],
+        [
+          14,
+          14,
+          49,
+          49
+        ],
+        [
+          23,
+          24,
+          40,
+          40
+        ],
+        [
+          15,
+          15,
+          49,
+          49
+        ],
+        [
+          9,
+          9,
+          55,
+          54
+        ],
+        [
+          8,
+          7,
+          55,
+          56
+        ],
+        [
+          6,
+          8,
+          57,
+          55
+        ],
+        [
+          6,
+          9,
+          57,
+          55
+        ]
+      ],
+      "pass": true
+    }
+  },
+  "processorQc": {
+    "communication-satellite": [
+      {
+        "path": "communication-satellite/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "launch-kit": [
+      {
+        "path": "launch-kit/processed/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [
+          [
+            0,
+            0
+          ]
+        ],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ],
+    "outcome-vfx": [
+      {
+        "path": "outcome-vfx/reentry-fire/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [
+          [
+            1,
+            0
+          ]
+        ],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      },
+      {
+        "path": "outcome-vfx/communication-wave/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      },
+      {
+        "path": "outcome-vfx/escape-trail/pipeline-meta.json",
+        "sourceEdgeTouchFrames": [],
+        "outputEdgeTouchFrames": [],
+        "pasteClampedFrames": [],
+        "emptyFrames": []
+      }
+    ]
+  },
+  "pass": true
+}

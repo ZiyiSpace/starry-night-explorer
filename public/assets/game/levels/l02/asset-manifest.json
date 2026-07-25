@@ -1,0 +1,349 @@
+{
+  "scope": "L02",
+  "status": "staging",
+  "runtimeDestinationUntouched": "public/assets/game/levels/l02",
+  "assets": [
+    {
+      "id": "l02.background.fx-mask",
+      "stagingPath": "background/background-fx-mask.png",
+      "frameSize": [
+        640,
+        360
+      ],
+      "frameCount": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "basis": "top-left"
+      }
+    },
+    {
+      "id": "l02.background.near",
+      "stagingPath": "background/background-near.png",
+      "frameSize": [
+        640,
+        360
+      ],
+      "frameCount": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "basis": "top-left"
+      }
+    },
+    {
+      "id": "l02.background.mid",
+      "stagingPath": "background/background-mid.png",
+      "frameSize": [
+        640,
+        360
+      ],
+      "frameCount": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "basis": "top-left"
+      }
+    },
+    {
+      "id": "l02.background.far",
+      "stagingPath": "background/background-far.png",
+      "frameSize": [
+        640,
+        360
+      ],
+      "frameCount": 1,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "basis": "top-left"
+      }
+    },
+    {
+      "id": "l02.facility-tiles",
+      "stagingPath": "facility-tiles/facility-tiles.png",
+      "image": "facility-tiles.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        32,
+        32
+      ],
+      "frameCount": 12,
+      "anchor": {
+        "x": 0,
+        "y": 0,
+        "basis": "top-left"
+      },
+      "clips": [
+        {
+          "name": "floor-beams-corners-hazard-cable",
+          "start": 0,
+          "frames": 12
+        }
+      ]
+    },
+    {
+      "id": "l02.gravity-console",
+      "stagingPath": "gravity-console/gravity-console.png",
+      "image": "gravity-console.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        96,
+        96
+      ],
+      "frameCount": 10,
+      "anchor": {
+        "x": 48,
+        "y": 48,
+        "basis": "wall-center"
+      },
+      "clips": [
+        {
+          "name": "earth-active",
+          "start": 0,
+          "frames": 2
+        },
+        {
+          "name": "mars-active",
+          "start": 2,
+          "frames": 2
+        },
+        {
+          "name": "moon-active",
+          "start": 4,
+          "frames": 2
+        },
+        {
+          "name": "switch-pulse",
+          "start": 6,
+          "frames": 4
+        }
+      ]
+    },
+    {
+      "id": "l02.fuse-pickup",
+      "stagingPath": "fuse-pickup/fuse-pickup.png",
+      "image": "fuse-pickup.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        32,
+        32
+      ],
+      "frameCount": 8,
+      "anchor": {
+        "x": 16,
+        "y": 16,
+        "basis": "visual-center"
+      },
+      "clips": [
+        {
+          "name": "hover-glow",
+          "start": 0,
+          "frames": 4
+        },
+        {
+          "name": "pickup-flash",
+          "start": 4,
+          "frames": 4
+        }
+      ]
+    },
+    {
+      "id": "l02.counterweight",
+      "stagingPath": "counterweight/counterweight.png",
+      "image": "counterweight.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        72,
+        72
+      ],
+      "frameCount": 1,
+      "anchor": {
+        "x": 36,
+        "y": 64,
+        "basis": "ground-center"
+      },
+      "clips": []
+    },
+    {
+      "id": "l02.pressure-plate",
+      "stagingPath": "pressure-plate/pressure-plate.png",
+      "image": "pressure-plate.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        96,
+        32
+      ],
+      "frameCount": 5,
+      "anchor": {
+        "x": 48,
+        "y": 28,
+        "basis": "ground-center"
+      },
+      "clips": [
+        {
+          "name": "raised",
+          "start": 0,
+          "frames": 1
+        },
+        {
+          "name": "pressing",
+          "start": 1,
+          "frames": 3
+        },
+        {
+          "name": "depressed",
+          "start": 4,
+          "frames": 1
+        }
+      ]
+    },
+    {
+      "id": "l02.isolation-gate",
+      "stagingPath": "isolation-gate/isolation-gate.png",
+      "image": "isolation-gate.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        96,
+        160
+      ],
+      "frameCount": 9,
+      "anchor": {
+        "x": 48,
+        "y": 152,
+        "basis": "frame-base-center"
+      },
+      "clips": [
+        {
+          "name": "closed",
+          "start": 0,
+          "frames": 1
+        },
+        {
+          "name": "unlocking",
+          "start": 1,
+          "frames": 2
+        },
+        {
+          "name": "opening",
+          "start": 3,
+          "frames": 5
+        },
+        {
+          "name": "open",
+          "start": 8,
+          "frames": 1
+        }
+      ]
+    },
+    {
+      "id": "l02.fuse-console",
+      "stagingPath": "fuse-console/fuse-console.png",
+      "image": "fuse-console.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        112,
+        112
+      ],
+      "frameCount": 7,
+      "anchor": {
+        "x": 56,
+        "y": 56,
+        "basis": "wall-center"
+      },
+      "clips": [
+        {
+          "name": "empty",
+          "start": 0,
+          "frames": 1
+        },
+        {
+          "name": "first-fuse",
+          "start": 1,
+          "frames": 1
+        },
+        {
+          "name": "second-fuse",
+          "start": 2,
+          "frames": 1
+        },
+        {
+          "name": "power-pulse",
+          "start": 3,
+          "frames": 4
+        }
+      ]
+    },
+    {
+      "id": "l02.exit-door",
+      "stagingPath": "exit-door/exit-door.png",
+      "image": "exit-door.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        112,
+        160
+      ],
+      "frameCount": 9,
+      "anchor": {
+        "x": 56,
+        "y": 152,
+        "basis": "frame-base-center"
+      },
+      "clips": [
+        {
+          "name": "unpowered",
+          "start": 0,
+          "frames": 1
+        },
+        {
+          "name": "powered-idle",
+          "start": 1,
+          "frames": 2
+        },
+        {
+          "name": "opening",
+          "start": 3,
+          "frames": 5
+        },
+        {
+          "name": "open",
+          "start": 8,
+          "frames": 1
+        }
+      ]
+    },
+    {
+      "id": "l02.facility-vfx",
+      "stagingPath": "facility-vfx/facility-vfx.png",
+      "image": "facility-vfx.png",
+      "layout": "horizontal-strip",
+      "frameSize": [
+        64,
+        64
+      ],
+      "frameCount": 18,
+      "anchor": {
+        "x": 32,
+        "y": 32,
+        "basis": "visual-center"
+      },
+      "clips": [
+        {
+          "name": "low-gravity-jump-trail",
+          "start": 0,
+          "frames": 6
+        },
+        {
+          "name": "pressure-impact-dust",
+          "start": 6,
+          "frames": 6
+        },
+        {
+          "name": "power-line-pulse",
+          "start": 12,
+          "frames": 6
+        }
+      ]
+    }
+  ]
+}

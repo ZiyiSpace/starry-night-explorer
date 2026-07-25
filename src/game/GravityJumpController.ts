@@ -14,6 +14,7 @@ export interface JumpSnapshot {
   landed: boolean;
   apexReached: boolean;
   reachedTarget: boolean;
+  targetReachedThisFrame: boolean;
 }
 
 export class GravityJumpController {
@@ -30,6 +31,7 @@ export class GravityJumpController {
   private lastGroundedAt = 0;
   private bufferedUntil: number | null = null;
   private reachedTarget = false;
+  private targetReachedThisFrame = false;
 
   constructor(config: GravityJumpConfig) {
     this.floorY = config.floorY;
@@ -57,6 +59,7 @@ export class GravityJumpController {
   step(deltaSeconds: number, nowMs: number): JumpSnapshot {
     let landed = false;
     let apexReached = false;
+    this.targetReachedThisFrame = false;
 
     if (this.grounded && this.bufferedUntil !== null && nowMs <= this.bufferedUntil) {
       this.startJump();
@@ -71,6 +74,7 @@ export class GravityJumpController {
       apexReached = previousVelocity < 0 && this.velocityY >= 0;
       if (!this.reachedTarget && previousY > this.targetY && this.y <= this.targetY) {
         this.reachedTarget = true;
+        this.targetReachedThisFrame = true;
       }
 
       if (this.y >= this.floorY && this.velocityY > 0) {
@@ -117,6 +121,7 @@ export class GravityJumpController {
       landed,
       apexReached,
       reachedTarget: this.reachedTarget,
+      targetReachedThisFrame: this.targetReachedThisFrame,
     };
   }
 }

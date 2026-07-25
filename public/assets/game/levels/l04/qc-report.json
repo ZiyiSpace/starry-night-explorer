@@ -1,0 +1,461 @@
+{
+  "level": "l04",
+  "passed": true,
+  "expectedPathPolicy": "staging mirror; no runtime expectedPath overwritten",
+  "files": [
+    {
+      "path": "l04/background-far.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGB",
+      "alphaPolicy": "opaque",
+      "opaquePass": true,
+      "hasTransparencyPass": null,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l04/background-mid.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l04/background-near.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l04/background-fx-mask.png",
+      "size": [
+        640,
+        360
+      ],
+      "expectedSize": [
+        640,
+        360
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l04/transfer-satellite.png",
+      "size": [
+        768,
+        64
+      ],
+      "expectedSize": [
+        768,
+        64
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l04/orbit-tiles.png",
+      "size": [
+        96,
+        16
+      ],
+      "expectedSize": [
+        96,
+        16
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l04/apogee-window.png",
+      "size": [
+        432,
+        72
+      ],
+      "expectedSize": [
+        432,
+        72
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    },
+    {
+      "path": "l04/debris-and-error.png",
+      "size": [
+        192,
+        96
+      ],
+      "expectedSize": [
+        192,
+        96
+      ],
+      "dimensionPass": true,
+      "mode": "RGBA",
+      "alphaPolicy": "alpha",
+      "opaquePass": null,
+      "hasTransparencyPass": true,
+      "hotMagentaPixels": 0,
+      "hotMagentaPass": true
+    }
+  ],
+  "frameChecks": [
+    {
+      "asset": "satellite",
+      "frame": 0,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 1,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 2,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 3,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 4,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 5,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 6,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 7,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 8,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 9,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 10,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "satellite",
+      "frame": 11,
+      "size": [
+        64,
+        64
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "orbit",
+      "frame": 0,
+      "size": [
+        32,
+        16
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "orbit",
+      "frame": 1,
+      "size": [
+        32,
+        16
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "orbit",
+      "frame": 2,
+      "size": [
+        32,
+        16
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "apogee",
+      "frame": 0,
+      "size": [
+        72,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "apogee",
+      "frame": 1,
+      "size": [
+        72,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "apogee",
+      "frame": 2,
+      "size": [
+        72,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "apogee",
+      "frame": 3,
+      "size": [
+        72,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "apogee",
+      "frame": 4,
+      "size": [
+        72,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "apogee",
+      "frame": 5,
+      "size": [
+        72,
+        72
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "debris",
+      "frame": 0,
+      "size": [
+        48,
+        48
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "debris",
+      "frame": 1,
+      "size": [
+        48,
+        48
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "debris",
+      "frame": 2,
+      "size": [
+        48,
+        48
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "debris",
+      "frame": 3,
+      "size": [
+        48,
+        48
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "debris",
+      "frame": 4,
+      "size": [
+        48,
+        48
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "debris",
+      "frame": 5,
+      "size": [
+        48,
+        48
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    },
+    {
+      "asset": "debris",
+      "frame": 6,
+      "size": [
+        48,
+        48
+      ],
+      "nonEmpty": true,
+      "edgeAlphaPixels": 0,
+      "edgeClearancePass": true
+    }
+  ]
+}

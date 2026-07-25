@@ -1,0 +1,37 @@
+{
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "frameCount": 24,
+  "clips": {
+    "normal": {
+      "start": 0,
+      "end": 3,
+      "frames": 4
+    },
+    "observe": {
+      "start": 4,
+      "end": 7,
+      "frames": 4
+    },
+    "think": {
+      "start": 8,
+      "end": 11,
+      "frames": 4
+    },
+    "remind": {
+      "start": 12,
+      "end": 15,
+      "frames": 4
+    },
+    "surprised": {
+      "start": 16,
+      "end": 19,
+      "frames": 4
+    },
+    "celebrate": {
+      "start": 20,
+      "end": 23,
+      "frames": 4
+    }
+  }
+}

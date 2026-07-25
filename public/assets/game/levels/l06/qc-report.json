@@ -1,0 +1,323 @@
+{
+  "level": "L06",
+  "pass": true,
+  "assets": {
+    "far": {
+      "size": [
+        640,
+        360
+      ],
+      "alphaBBox": [
+        0,
+        0,
+        640,
+        360
+      ],
+      "transparentPixelCount": 0,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "mid": {
+      "size": [
+        640,
+        360
+      ],
+      "alphaBBox": [
+        46,
+        54,
+        591,
+        294
+      ],
+      "transparentPixelCount": 222189,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "near": {
+      "size": [
+        640,
+        360
+      ],
+      "alphaBBox": [
+        19,
+        255,
+        621,
+        342
+      ],
+      "transparentPixelCount": 225136,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "fx-mask": {
+      "size": [
+        640,
+        360
+      ],
+      "alphaBBox": [
+        17,
+        7,
+        619,
+        348
+      ],
+      "transparentPixelCount": 228607,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "central-bodies": {
+      "frameSize": [
+        160,
+        160
+      ],
+      "frameCount": 3,
+      "alphaBboxes": [
+        [
+          12,
+          13,
+          148,
+          147
+        ],
+        [
+          12,
+          12,
+          148,
+          147
+        ],
+        [
+          12,
+          13,
+          148,
+          147
+        ]
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "satellites": {
+      "frameSize": [
+        48,
+        48
+      ],
+      "frameCount": 12,
+      "alphaBboxes": [
+        [
+          12,
+          12,
+          36,
+          36
+        ],
+        [
+          12,
+          12,
+          36,
+          36
+        ],
+        [
+          12,
+          12,
+          36,
+          36
+        ],
+        [
+          12,
+          12,
+          36,
+          36
+        ],
+        [
+          10,
+          12,
+          39,
+          36
+        ],
+        [
+          6,
+          12,
+          43,
+          37
+        ],
+        [
+          5,
+          12,
+          43,
+          36
+        ],
+        [
+          10,
+          12,
+          38,
+          37
+        ],
+        [
+          10,
+          13,
+          38,
+          36
+        ],
+        [
+          6,
+          12,
+          43,
+          36
+        ],
+        [
+          5,
+          12,
+          43,
+          36
+        ],
+        [
+          11,
+          12,
+          37,
+          37
+        ]
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "experiment-instruments": {
+      "sheetSize": [
+        320,
+        160
+      ],
+      "expectedSize": [
+        320,
+        160
+      ],
+      "alphaBBox": [
+        6,
+        27,
+        314,
+        132
+      ],
+      "empty": false,
+      "outputEdgeTouch": false,
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    },
+    "outcome-vfx": {
+      "frameSize": [
+        64,
+        64
+      ],
+      "frameCount": 18,
+      "alphaBboxes": [
+        [
+          26,
+          26,
+          38,
+          37
+        ],
+        [
+          23,
+          24,
+          40,
+          40
+        ],
+        [
+          18,
+          19,
+          45,
+          45
+        ],
+        [
+          16,
+          16,
+          48,
+          48
+        ],
+        [
+          15,
+          17,
+          49,
+          47
+        ],
+        [
+          17,
+          18,
+          47,
+          45
+        ],
+        [
+          14,
+          31,
+          16,
+          33
+        ],
+        [
+          12,
+          31,
+          25,
+          33
+        ],
+        [
+          11,
+          30,
+          41,
+          34
+        ],
+        [
+          14,
+          28,
+          53,
+          33
+        ],
+        [
+          12,
+          27,
+          51,
+          35
+        ],
+        [
+          11,
+          28,
+          45,
+          33
+        ],
+        [
+          18,
+          21,
+          45,
+          44
+        ],
+        [
+          21,
+          21,
+          44,
+          43
+        ],
+        [
+          19,
+          19,
+          44,
+          45
+        ],
+        [
+          18,
+          18,
+          46,
+          45
+        ],
+        [
+          20,
+          20,
+          44,
+          44
+        ],
+        [
+          20,
+          20,
+          45,
+          44
+        ]
+      ],
+      "emptyFrames": [],
+      "outputEdgeTouchFrames": [],
+      "visibleHotMagentaPixels": 0,
+      "pass": true
+    }
+  }
+}
