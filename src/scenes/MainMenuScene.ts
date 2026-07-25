@@ -2,6 +2,8 @@ import * as Phaser from 'phaser';
 import { LevelRouter } from '../map/LevelRouter';
 import { SaveManager } from '../map/SaveManager';
 import { StarManager } from '../map/StarManager';
+import { MusicDirector } from '../services/MusicDirector';
+import { playUiConfirm, playUiHover } from '../services/UiSound';
 
 interface MenuOption {
   label: string;
@@ -37,6 +39,7 @@ export class MainMenuScene extends Phaser.Scene {
     this.optionViews = [];
     this.options = [];
     this.selectedIndex = 0;
+    MusicDirector.ensureMenuLoop(this.sound);
     this.prepareTextures();
     this.add.image(
       this.scale.width / 2,
@@ -150,7 +153,10 @@ export class MainMenuScene extends Phaser.Scene {
         label,
       ]).setSize(302, 58).setInteractive({ useHandCursor: true });
 
-      container.on('pointerover', () => this.selectOption(index));
+      container.on('pointerover', () => {
+        if (index !== this.selectedIndex) playUiHover(this);
+        this.selectOption(index);
+      });
       container.on('pointerdown', () => this.activateOption(index));
       this.optionViews.push({ container, highlight, icon, cursor, label });
     });
@@ -207,6 +213,7 @@ export class MainMenuScene extends Phaser.Scene {
 
   private moveSelection(offset: number): void {
     const next = Phaser.Math.Wrap(this.selectedIndex + offset, 0, this.options.length);
+    if (next !== this.selectedIndex) playUiHover(this);
     this.selectOption(next);
   }
 
@@ -251,6 +258,7 @@ export class MainMenuScene extends Phaser.Scene {
 
   private activateOption(index: number): void {
     const view = this.optionViews[index];
+    playUiConfirm(this);
     this.selectOption(index);
     this.tweens.add({
       targets: view.container,

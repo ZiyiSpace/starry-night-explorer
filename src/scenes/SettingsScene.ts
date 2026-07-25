@@ -6,6 +6,7 @@ import {
   SettingsStore,
   type GameSettings,
 } from '../services/SettingsStore';
+import { playUiConfirm, playUiHover } from '../services/UiSound';
 import { ProgressStore } from '../services/ProgressStore';
 import { addStarBadge } from '../ui/SceneEffects';
 
@@ -243,11 +244,15 @@ export class SettingsScene extends Phaser.Scene {
     const bindingIndex = this.controls.length;
     const hitArea = this.add.zone(397, y, 350, 40).setInteractive({ useHandCursor: true });
     const toggle = (): void => {
+      playUiConfirm(this);
       writeValue(!readValue());
       draw();
       if (notify) this.showToast(`${label}：${readValue() ? '开启' : '关闭'}`);
     };
-    hitArea.on('pointerover', () => this.selectControl(bindingIndex));
+    hitArea.on('pointerover', () => {
+      if (bindingIndex !== this.selectedIndex) playUiHover(this);
+      this.selectControl(bindingIndex);
+    });
     hitArea.on('pointerdown', toggle);
 
     draw();
@@ -324,8 +329,14 @@ export class SettingsScene extends Phaser.Scene {
       .setStrokeStyle(2, GOLD_LIGHT, 0);
     const backHit = this.add.zone(640, 670, 86, 62).setInteractive({ useHandCursor: true });
     const backIndex = this.controls.length;
-    backHit.on('pointerover', () => this.selectControl(backIndex));
-    backHit.on('pointerdown', () => this.returnToMenu());
+    backHit.on('pointerover', () => {
+      if (backIndex !== this.selectedIndex) playUiHover(this);
+      this.selectControl(backIndex);
+    });
+    backHit.on('pointerdown', () => {
+      playUiConfirm(this);
+      this.returnToMenu();
+    });
     this.add.text(640, 704, '返回', {
       color: '#f7d47b',
       fontFamily: PIXEL_FONT,
@@ -368,6 +379,7 @@ export class SettingsScene extends Phaser.Scene {
       .setInteractive({ useHandCursor: true });
     const bindingIndex = this.controls.length;
     container.on('pointerover', () => {
+      if (bindingIndex !== this.selectedIndex) playUiHover(this);
       this.selectControl(bindingIndex);
       container.setScale(1.035);
       inner.setFillStyle(danger ? 0xc76e51 : 0xe6bd63);
@@ -377,6 +389,7 @@ export class SettingsScene extends Phaser.Scene {
       inner.setFillStyle(danger ? 0xa95a43 : 0xd5a94f);
     });
     container.on('pointerdown', () => {
+      playUiConfirm(this);
       this.tweens.add({
         targets: container,
         scale: 0.95,

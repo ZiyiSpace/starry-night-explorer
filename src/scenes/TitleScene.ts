@@ -1,4 +1,5 @@
 import * as Phaser from 'phaser';
+import { MusicDirector } from '../services/MusicDirector';
 import { addAmbientStarfield, addLivingBackground } from '../ui/SceneEffects';
 
 export class TitleScene extends Phaser.Scene {
@@ -7,6 +8,7 @@ export class TitleScene extends Phaser.Scene {
   }
 
   create(): void {
+    MusicDirector.stop(this.sound);
     addLivingBackground(this, 'home', { overscan: 34 });
     addAmbientStarfield(this, { count: 24, depth: -8, maxY: 510 });
 
@@ -32,6 +34,7 @@ export class TitleScene extends Phaser.Scene {
   }
 
   private openMenu(): void {
+    MusicDirector.startTitleIntro(this.sound);
     this.scene.start('MainMenuScene');
   }
 }

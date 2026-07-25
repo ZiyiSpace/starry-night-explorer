@@ -1,4 +1,5 @@
 import * as Phaser from 'phaser';
+import { playUiConfirm, playUiHover } from '../services/UiSound';
 
 export const addFullscreenImage = (scene: Phaser.Scene, texture: string): Phaser.GameObjects.Image => {
   return scene.add.image(scene.scale.width / 2, scene.scale.height / 2, texture)
@@ -32,6 +33,7 @@ export const addButton = (
     .setInteractive({ useHandCursor: true });
 
   button.on('pointerover', () => {
+    playUiHover(scene);
     background.setFrame(1);
     scene.tweens.add({ targets: button, scale: 1.045, duration: 120, ease: 'Sine.Out' });
   });
@@ -40,6 +42,7 @@ export const addButton = (
     scene.tweens.add({ targets: button, scale: 1, duration: 120, ease: 'Sine.Out' });
   });
   button.on('pointerdown', () => {
+    playUiConfirm(scene);
     background.setFrame(2);
     if (!scene.anims.exists('ui-click-gold-burst')) {
       scene.anims.create({

@@ -15,6 +15,10 @@ export class PreloadScene extends Phaser.Scene {
 
     this.load.image('background', 'assets/ui/背景图.png');
     this.load.image('home', 'assets/ui/首页.png');
+    this.load.audio('bgm-space-quest-intro', 'assets/audio/space-quest-intro.ogg');
+    this.load.audio('bgm-space-quest-loop', 'assets/audio/space-quest-loop.ogg');
+    this.load.audio('ui-hover', 'assets/audio/ui-hover-loud.wav');
+    this.load.audio('ui-confirm', 'assets/audio/ui-confirm-loud.wav');
     this.load.image('notebook', 'assets/ui/手册页面.jpg');
     this.load.image('detail-page', 'assets/ui/2级页面.jpg');
     this.load.image('level-map', 'assets/ui/关卡地图.jpg');

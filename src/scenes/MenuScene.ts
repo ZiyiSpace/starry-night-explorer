@@ -6,6 +6,7 @@ import {
 } from '../map/MapNode';
 import { SaveManager } from '../map/SaveManager';
 import { StarManager } from '../map/StarManager';
+import { playUiConfirm, playUiHover } from '../services/UiSound';
 import { addButton } from '../ui/SceneUi';
 
 interface ScreenPosition {
@@ -310,6 +311,7 @@ export class MenuScene extends Phaser.Scene {
     }
 
     container.on('pointerover', () => {
+      playUiHover(this);
       this.tweens.add({
         targets: container,
         scale: node.unlocked ? 1.06 : 1.02,
@@ -320,7 +322,10 @@ export class MenuScene extends Phaser.Scene {
     container.on('pointerout', () => {
       this.tweens.add({ targets: container, scale: 1, duration: 130, ease: 'Sine.Out' });
     });
-    container.on('pointerdown', () => this.openLevel(node.id));
+    container.on('pointerdown', () => {
+      playUiConfirm(this);
+      this.openLevel(node.id);
+    });
   }
 
   private openLevel(levelId: LevelId): void {
